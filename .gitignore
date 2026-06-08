@@ -1,0 +1,22 @@
+# Secrets
+*.env
+*.key
+*secret*
+*apiKey*
+openclaw.json
+settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
